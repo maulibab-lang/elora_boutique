@@ -1,0 +1,1 @@
+{"code":"ELORA-GIFT-F311DC","amount":500,"balance":500,"from":"mauliba","to":"rani","mobile":"7567731121","message":"vburijenfvmc,d","status":"Pending Activation","date":"26-12-2026"}
